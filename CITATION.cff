@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+title: Adaptarse o sofocarse
+message: >-
+  Si utiliza o cita esta obra, hágalo según los datos de
+  preferred-citation, con su DOI. No cite directamente las
+  direcciones de despliegue.
+type: software
+authors:
+  - given-names: Miguel
+    family-names: Moreno-Muñoz
+    email: utilizas@gmail.com
+    affiliation: Universidad de Granada
+    orcid: 'https://orcid.org/0000-0002-0746-9587'
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21215154
+    description: DOI de la versión 1.0
+repository-code: 'https://github.com/utilizas/sofoc'
+url: 'https://sofoc.netlify.app/'
+abstract: >-
+  Informe académico documentado sobre el déficit estructural
+  de climatización en la Europa central y del sur,
+  contrastado con dos décadas de olas de calor recurrentes
+  (1995–2026). Incluye un simulador térmico interactivo
+  (JavaScript, modelo RC) y desarrolla una taxonomía del
+  negacionismo climático —teórico, práctico y performativo—
+  aplicada al retraso normativo en la adaptación del parque
+  edificado.
+keywords:
+  - negacionismo práctico
+  - olas de calor
+  - mortalidad atribuible
+  - adaptación climática
+  - noches tropicales
+  - normativa de edificación
+  - bomba de calor reversible
+license: CC-BY-NC-SA-4.0
+version: '1.0'
+date-released: '2026-07-05'
+preferred-citation:
+  type: report
+  title: >-
+    Adaptarse o sofocarse. El déficit de climatización en la
+    Europa del calor extremo: evidencia, impactos y
+    epistemología del negacionismo práctico (1995–2026)
+  authors:
+    - given-names: Miguel
+      family-names: Moreno-Muñoz
+      affiliation: Universidad de Granada
+      orcid: 'https://orcid.org/0000-0002-0746-9587'
+  version: '1.0'
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.21215154
+  url: 'https://sofoc.netlify.app/'
+  year: 2026
+  month: 7
+  languages:
+    - es
